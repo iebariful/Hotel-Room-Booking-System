@@ -22,11 +22,11 @@ Hello 👋, I'm <strong>Md. Ariful Islam </strong>. At this repository i will be
 
 <!-- my social media links -->
 
-[facebook-url]: https://www.faceook.com/SamiurRahmanMukul
-[instagram-url]: https://www.instagram.com/samiur_rahman_mukul
-[twitter-url]: https://www.twitter.com/SamiurRahMukul
-[linkedin-url]: https://www.linkedin.com/in/SamiurRahmanMukul
-[github-url]: https://www.github.com/SamiurRahmanMukul
+[facebook-url]: https://www.facebook.com/share/1FiJ1SdoZY/
+[instagram-url]: https://www.instagram.com/ariful_ieb/?utm_source=ig_web_button_share_sheet
+[twitter-url]: https://github.com/iebariful
+[linkedin-url]: https://www.linkedin.com/in/md-ariful-islam-1003a5229/
+[github-url]: https://github.com/iebariful
 
 <!-- shield icon links -->
 
