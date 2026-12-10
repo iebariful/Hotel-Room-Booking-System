@@ -15,7 +15,7 @@ function Footers() {
       <h2>Beach Resort | Hotel Room Booking System</h2>
       <p>
         ©2026 Beach Resort — Developed By{' '}
-        <a href='https://www.linkedin.com/in/md-ariful-islam-1003a5229/' rel='noreferrer' target='_blank'>
+        <a className='text-color-primary hover:text-color-secondary' href='https://www.linkedin.com/in/md-ariful-islam-1003a5229/' target='_blank'>
           Md.Ariful Islam
         </a>
       </p>

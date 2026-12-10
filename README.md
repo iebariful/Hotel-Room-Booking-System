@@ -6,8 +6,6 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Github][github-shield]][github-url]
 
-<!-- ![Frontend Screenshot](https://raw.githubusercontent.com/SamiurRahmanMukul/Hotel-Room-Booking-System/main/frontend-screenshot.png) -->
-
 ![Frontend Screenshot](https://github.com/iebariful/Hotel-Room-Booking-System/blob/main/frontend-screenshot.png)
 
 # ✨ Beach Resort | Hotel Room Booking System
